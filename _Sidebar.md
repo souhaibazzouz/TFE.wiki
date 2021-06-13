@@ -10,5 +10,3 @@
 >>* [DNS]()
 
 * [Business Aspect]()
-
-* [Rapport]()
