@@ -6,7 +6,7 @@
 >>* [Image Processing](https://github.com/souhaibazzouz/TFE/wiki/Image-Processing)
 >>* [Website](https://github.com/souhaibazzouz/TFE/wiki/Website)
 >>* [Database](https://github.com/souhaibazzouz/TFE/wiki/Database)
->>* [VPS]()
+>>* [VPS](https://github.com/souhaibazzouz/TFE/wiki/VPS)
 >>* [DNS]()
 
 * [Business Aspect]()
