@@ -28,10 +28,11 @@ traitement d’images mais également le drone et ses composants, les images ré
 celui-ci et les recherches liées au projet.
 
 ### Création et choix du Logo :
+
+![logo](https://user-images.githubusercontent.com/45404921/121820345-93afde00-cc92-11eb-94fe-4fa91417423e.png)
 J'ai opté pour un logo simple mais qui permet aux personnes de se rappeler de ce dernier.
 Nous retrouvons une forme de cube où l’on distingue en 
 rouge un P, en jaune un A et en vert un R pour former le mot PAR. Avec un peu 
 d’imagination, le P deviendra un drapeau qui, comme dans les cartes, permet de 
 pointer un endroit sur celle-ci. L’addition entre le A et le R permettra de former 
 des ailes pour schématiser le drone et la barre entre les deux sera la caméra.
-![logo](https://user-images.githubusercontent.com/45404921/121820345-93afde00-cc92-11eb-94fe-4fa91417423e.png)
